@@ -2,5 +2,6 @@
 // 폴더 이름과 대소문자까지 정확히 같아야 합니다.
 const PROJECT_IDS = [
   "battery-anomaly-detection",
-  "heatwave-solar"
+  "heatwave-solar",
+  "mlb-abs-dea'
 ];
