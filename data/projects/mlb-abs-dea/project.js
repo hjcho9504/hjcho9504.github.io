@@ -6,7 +6,7 @@ registerProject({
   role: "팀 프로젝트 (5인) · 기술경영데이터분석 · 데이터 분석",
   summary: "2026 MLB ABS 챌린지를 성공률이 아닌 ‘얼마나 가치 있게 썼는가’로 평가하기 위해, 구단·타자·포수 단위로 DEA(산출지향 BCC)를 적용해 개선 방향을 도출했습니다.",
   tags: ["R", "DEA", "BCC 모형", "Benchmarking", "민감도 분석", "스포츠 데이터"],
-  thumbnail: "",
+  thumbnail: "BCC-model.png",
   details: [
     {
       title: "문제 정의",
