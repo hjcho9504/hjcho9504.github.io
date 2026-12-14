@@ -3,5 +3,6 @@
 const PROJECT_IDS = [
   "battery-anomaly-detection",
   "heatwave-solar",
-  "mlb-abs-dea"
+  "mlb-abs-dea",
+  "logistics-center-layout"
 ];
