@@ -42,7 +42,7 @@ registerProject({
     }
   ],
   images: [
-    // { src: "club-frontier.png", caption: "구단별 공격·수비 BCC 효율경계" },
+    { src: "BCC-model.png", caption: "구단별 공격·수비 BCC 효율경계" }
     // { src: "batter-types.png", caption: "타자별 챌린지 활용 유형(A~D)" }
   ],
   links: [
