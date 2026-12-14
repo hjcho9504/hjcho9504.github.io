@@ -6,7 +6,7 @@ registerProject({
   role: "팀 프로젝트 · 물류관리 · AI 활용 최적화 및 물류 흐름 분석",
   summary: "입고·보관·피킹·포장·분류·출고 흐름을 기준으로, 건물 형태와 물동량이 다른 5개 물류센터의 부서 간 이동거리를 최소화하는 배치를 AI 도구를 활용한 케이스별 최적화로 도출했습니다.",
   tags: ["물류센터 설계", "시설배치", "물동량 분석", "AI 활용", "Simulated Annealing", "VNS", "LNS", "메타휴리스틱"],
-  thumbnail: "",
+  thumbnail: "case3-layout.png",
   details: [
     {
       title: "문제 정의",
